@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboStart Academy | Learn. Build. Innovate.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="#home"
+          ><div class="brand-icon">🤖</div>
+          <span
+            >Robo<span>Start</span
+            ><small
+              style="
+                display: block;
+                font-size: 0.66rem;
+                font-weight: 500;
+                color: #d4e3ed;
+              "
+              >Academy</small
+            ></span
+          ></a
+        >
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+          ☰
+        </button>
+        <nav class="navlinks" id="navLinks">
+          <a href="#about">About</a><a href="#workshops">Workshops</a
+          ><a href="#learn">What You'll Learn</a>
+        </nav>
+        <a class="btn nav-cta" href="#register">Join a Workshop ↗</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Learn · Build · Innovate</div>
+            <h1>Turn Your Ideas Into <em>Real Robots.</em></h1>
+            <p>
+              Hands-on robotics workshops for curious minds. Start building,
+              coding, and creating your own smart projects.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#workshops">Explore Workshops ↗</a
+              ><a class="btn btn-outline" href="#register">Join Now ✦</a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img
+              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85"
+              alt="Engineering student working on a robotics project"
+            />
+            <div class="float-tag">
+              <strong>Build it yourself</strong>Learn by doing, not just
+              watching.
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85"
+              alt="Hands-on engineering and robotics work"
+            />
+          </div>
+          <div class="about-copy">
+            <div class="eyebrow">About us</div>
+            <h3>RoboStart Academy</h3>
+            <p>
+              We’re a community-driven academy dedicated to teaching robotics
+              and automation through practical, engaging workshops. Our goal is
+              to turn your passion for technology into real skills, one project
+              at a time.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <strong>3+</strong><small>Workshop tracks</small>
+              </div>
+              <div class="stat">
+                <strong>500+</strong><small>Curious learners</small>
+              </div>
+              <div class="stat">
+                <strong>20+</strong><small>Projects built</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="workshops" id="workshops">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow">Our workshops</div>
+            <h2>Choose Your Workshop</h2>
+            <p>
+              Start with the basics, then bring your ideas to life through
+              practical challenges.
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <img
+                src="https://images.unsplash.com/photo-1553406830-ef5e7b4e9b5?auto=format&fit=crop&w=800&q=85"
+                alt="Arduino electronics board"
+              />
+              <div class="card-body">
+                <h3>Arduino Basics</h3>
+                <p>
+                  Start your journey with Arduino, circuits, and simple
+                  interactive projects.
+                </p>
+                <a class="learn-link" href="#register">Learn More →</a>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="https://images.unsplash.com/photo-1561144257-e32e9f8f5b7?auto=format&fit=crop&w=800&q=85"
+                alt="Small robotics project"
+              />
+              <div class="card-body">
+                <h3>Robot Building</h3>
+                <p>
+                  Build and program your own robot while exploring sensors and
+                  motors.
+                </p>
+                <a class="learn-link" href="#register">Learn More →</a>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=85"
+                alt="Smart home technology"
+              />
+              <div class="card-body">
+                <h3>Smart Home Projects</h3>
+                <p>Explore smart solutions and automation for everyday life.</p>
+                <a class="learn-link" href="#register">Learn More →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="learn">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow">What you'll learn</div>
+            <h2>Skills for the Future</h2>
+            <p>
+              Get comfortable with the building blocks of robotics and
+              automation.
+            </p>
+          </div>
+          <div class="learn-grid">
+            <div class="learn-item">
+              <div class="learn-icon">⌘</div>
+              <h4>Sensors & Actuators</h4>
+              <p>Understand inputs, outputs, and motion.</p>
+            </div>
+            <div class="learn-item">
+              <div class="learn-icon">&lt;/&gt;</div>
+              <h4>Programming</h4>
+              <p>Logic, code, and control basics.</p>
+            </div>
+            <div class="learn-item">
+              <div class="learn-icon">⚡</div>
+              <h4>Electronics</h4>
+              <p>Circuits and components fundamentals.</p>
+            </div>
+            <div class="learn-item">
+              <div class="learn-icon">⚙</div>
+              <h4>Automation</h4>
+              <p>Connect systems to solve real problems.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container cta-inner">
+          <div>
+            <h2>Ready to build something amazing?</h2>
+            <p>
+              Join our next workshop and be part of the RoboStart community.
+            </p>
+          </div>
+          <a class="btn" href="#register">Register Now ↗</a>
+        </div>
+      </section>
+      <section class="register" id="register">
+        <div class="container register-grid">
+          <div class="register-info">
+            <div class="eyebrow">Get started</div>
+            <h2
+              style="
+                font-family: &quot;Space Grotesk&quot;;
+                font-size: 2.2rem;
+                margin: 12px 0;
+              "
+            >
+              Join a Workshop
+            </h2>
+            <p>
+              Tell us what you're interested in and our team will get back to
+              you with the next available sessions.
+            </p>
+            <div class="contact-line">✉ hello@robostart.example</div>
+            <div class="contact-line">
+              ⌁ Beginner-friendly · Hands-on learning · Project based
+            </div>
+          </div>
+          <form class="form" id="registrationForm">
+            <div>
+              <label for="name">Full name</label
+              ><input id="name" name="name" required placeholder="Your name" />
+            </div>
+            <div>
+              <label for="email">Email address</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+            <div class="full">
+              <label for="workshop">Choose a workshop</label
+              ><select id="workshop" name="workshop" required>
+                <option value="" disabled selected>Select a track</option>
+                <option>Arduino Basics</option>
+                <option>Robot Building</option>
+                <option>Smart Home Projects</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="message"
+                >Anything you'd like us to know? (optional)</label
+              ><input
+                id="message"
+                name="message"
+                placeholder="Tell us about your interests..."
+              />
+            </div>
+            <div class="full">
+              <button class="btn" type="submit">Send Registration ↗</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home"
+          ><div class="brand-icon">🤖</div>
+          <span
+            >Robo<span>Start</span
+            ><small
+              style="
+                display: block;
+                font-size: 0.66rem;
+                font-weight: 500;
+                color: #d4e3ed;
+              "
+              >Academy</small
+            ></span
+          ></a
+        >
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn">in</a
+          ><a href="#" aria-label="YouTube">▶</a
+          ><a href="#" aria-label="Instagram">◎</a>
+        </div>
+        <p>Learn Robotics. Build Your Future. © 2026 RoboStart</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
